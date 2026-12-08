@@ -1,0 +1,4 @@
+Model,Accuracy,Precision (macro),Recall (macro),F1 (macro),Salah prediksi
+DNN (rata-rata 5 seed),98.55 ± 0.67,98.65 ± 0.64,98.55 ± 0.67,98.54 ± 0.67,6.4
+DNN (seed 42),99.32,99.37,99.32,99.32,3
+SVM,98.64,98.81,98.64,98.63,6
